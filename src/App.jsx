@@ -1,12 +1,11 @@
-import { useState, useEffect } from 'react'
-import './App.css'
+import { useState, useEffect } from 'react';
+import Esercizio from './esercizio/Esercizio';
 
 function App() {
 
-  return 
-    <>
+  return <>
      <Esercizio />
     </>
 }
 
-export default App
+export default App;
