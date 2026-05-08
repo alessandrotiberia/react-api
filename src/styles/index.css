@@ -1,0 +1,101 @@
+/* CSS: Rimuove i margini predefiniti del browser dalla pagina intera */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* CSS: Stile per la barra scura in alto */
+.header-principale {
+    background-color: #22223b;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+.contenitore-principale {
+    text-align: center;
+    padding: 20px;
+}
+
+.titolo-pagina {
+    margin-bottom: 5px;
+    font-size: 36px;
+}
+
+.sottotitolo-pagina {
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+/* CSS: Crea una griglia reattiva. 
+   grid-template-columns con auto-fit e minmax dice al browser di creare colonne
+   larghe almeno 300px. Se lo schermo si allarga, aggiunge piu colonne in automatico. */
+.griglia-attori {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CSS: Flexbox usato qui per allineare gli elementi dentro ogni singola carta in colonna e centrarli */
+.carta-attore {
+    background-color: #22223b;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nome-attore {
+    margin-top: 0;
+    font-size: 28px;
+}
+
+.immagine-attore {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 4px;
+}
+
+.dettagli-anagrafici {
+    margin-top: 10px;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.biografia-attore {
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.titolo-sezione {
+    font-size: 14px;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+.contenuto-sezione {
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 0;
+    text-align: center;
+}
+
+/* CSS: Colori specifici per i testi finali come nella foto */
+.testo-conosciuto-per {
+    color: #d9534f;
+}
+
+.testo-premi {
+    color: #f0ad4e;
+}
